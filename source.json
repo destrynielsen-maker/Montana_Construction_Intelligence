@@ -1,0 +1,39 @@
+{
+  "state": "MT",
+  "issuer": "Bozeman",
+  "city": "Bozeman",
+  "county": "Gallatin",
+  "attribution": "City of Bozeman Community Development, Building Permit Data Dashboard",
+  "attribution_url": "https://www.bozemanmt.gov/departments/community-development/data-dashboard",
+  "source_url": "https://services3.arcgis.com/f4hk1qcfxRJ0L2BU/arcgis/rest/services/BP_Comm_Dev_Report_Data_view/FeatureServer/0",
+  "adapter": "arcgis",
+  "oid_field": "OBJECTID",
+  "id_field": "PERMIT_NUMBER",
+  "date_field": "PERMIT_ISSUE_DATE",
+  "date_format": "epoch_ms",
+  "date_timezone": "America/Denver",
+  "where": "WORK_CATEGORY_DESC='BRN RESIDENTIAL NEW' AND PERMIT_TYPE IN ('BP RESIDENTIAL - 1 & 2 FAMILY','BP RESIDENTIAL - MULTIFAMILY')",
+  "page_size": 500,
+  "classification_field": "PERMIT_TYPE",
+  "classification_by_value": {
+    "BP RESIDENTIAL - 1 & 2 FAMILY": "RESIDENTIAL",
+    "BP RESIDENTIAL - MULTIFAMILY": "MULTIFAMILY"
+  },
+  "fields": {
+    "address": "LOCATION",
+    "description": "APPLICATION_DESC",
+    "permit_type": "PERMIT_TYPE",
+    "source_status": "PERMIT_STATUS",
+    "valuation": "VALUATION",
+    "units": "New_Dwelling_Units"
+  },
+  "scope": "City of Bozeman building permits in the City's new-residential work category with an explicit issue date. Covers the 1\u20132 family class, which includes new accessory dwelling units, and the multifamily building class. Supplemental trades, commercial work and the rest of Gallatin County are outside this configuration.",
+  "control": {
+    "id": "2600040921",
+    "date": "2026-12-01"
+  },
+  "excluded_ids": [
+    "2600041020",
+    "2600041112"
+  ]
+}
