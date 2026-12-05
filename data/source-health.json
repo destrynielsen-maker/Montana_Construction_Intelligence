@@ -1,0 +1,18 @@
+{
+  "state": "MT",
+  "issuer": "Bozeman",
+  "record_kind": "building_permit",
+  "source_name": "City of Bozeman Community Development, Building Permit Data Dashboard",
+  "source_url": "https://services3.arcgis.com/f4hk1qcfxRJ0L2BU/arcgis/rest/services/BP_Comm_Dev_Report_Data_view/FeatureServer/0",
+  "status": "successful",
+  "freshness": "fresh",
+  "last_attempt_at": "2026-12-05T21:30:47+00:00",
+  "last_successful_refresh": "2026-12-05T21:30:47+00:00",
+  "latest_official_record_date": "2026-12-01",
+  "latest_collected_record_date": "2026-12-01",
+  "coverage_start": "2026-09-07",
+  "coverage_end": "2026-12-05",
+  "collected_count": 22,
+  "retained_count": 22,
+  "limitation": "City of Bozeman building permits in the City's new-residential work category with an explicit issue date. Covers the 1–2 family class, which includes new accessory dwelling units, and the multifamily building class. Supplemental trades, commercial work and the rest of Gallatin County are outside this configuration."
+}
