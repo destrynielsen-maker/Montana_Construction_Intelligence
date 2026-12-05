@@ -2,6 +2,8 @@
 
 The first collector covers Bozeman. City of Bozeman building permits in the City's new-residential work category with an explicit issue date. Covers the 1–2 family class, which includes new accessory dwelling units, and the multifamily building class. Supplemental trades, commercial work and the rest of Gallatin County are outside this configuration.
 
+The [City of Kalispell Current Year Building Permits map](https://services6.arcgis.com/o8tYBvi7zCbkyszZ/arcgis/rest/services/Building_Permits/FeatureServer/1) adds new primary residences from the city's SFR-NEW work class in a 30-day window. That class includes some attached townhouses. The collector preserves the city's issue date as published and reports Kalispell's source health separately.
+
 - [Dashboard](https://destrynielsen-maker.github.io/Montana_Construction_Intelligence/)
 - [Permit JSON](https://destrynielsen-maker.github.io/Montana_Construction_Intelligence/data/permits.json)
 - [Permit CSV](https://destrynielsen-maker.github.io/Montana_Construction_Intelligence/data/permits.csv)
