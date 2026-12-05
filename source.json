@@ -35,5 +35,52 @@
   "excluded_ids": [
     "2600041020",
     "2600041112"
+  ],
+  "additional_sources": [
+    {
+      "state": "MT",
+      "issuer": "Billings",
+      "city": "Billings",
+      "attribution": "City of Billings Building Division Weekly Permits Issued",
+      "attribution_url": "https://www.billingsmt.gov/67/Building",
+      "source_url": "https://www.billingsmt.gov/Archive.aspx",
+      "adapter": "billings_weekly_pdf",
+      "id_field": "number",
+      "date_field": "issued",
+      "date_format": "iso",
+      "date_timezone": "America/Denver",
+      "window_days": 35,
+      "freshness_days": 14,
+      "classification_field": "classification",
+      "classification_by_value": {
+        "SINGLE_FAMILY": "SINGLE_FAMILY",
+        "RESIDENTIAL": "RESIDENTIAL",
+        "MULTIFAMILY": "MULTIFAMILY",
+        "COMMERCIAL": "COMMERCIAL"
+      },
+      "fields": {
+        "address": "address",
+        "project_name": "project_name",
+        "permit_type": "permit_type",
+        "source_status": "source_status",
+        "contractor": "contractor",
+        "valuation": "valuation"
+      },
+      "scope": "City-issued building permits in dated weekly PDFs. Includes the City's new residential categories and commercial only where the source project description confirms ground-up building work. Trade, additions, remodeling, accessory structures, the county outside Billings, and unpublished weeks are outside coverage. Source dates reflect the City reports.",
+      "control": {
+        "id": "PR2600346",
+        "date": "2026-11-23"
+      },
+      "controls": [
+        {
+          "id": "PR2603717",
+          "date": "2026-11-04"
+        }
+      ],
+      "excluded_ids": [
+        "PR2600349",
+        "BP-24-03389"
+      ]
+    }
   ]
 }
