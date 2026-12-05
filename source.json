@@ -35,5 +35,52 @@
   "excluded_ids": [
     "2600041020",
     "2600041112"
+  ],
+  "additional_sources": [
+    {
+      "state": "MT",
+      "issuer": "Kalispell",
+      "city": "Kalispell",
+      "county": "Flathead",
+      "attribution": "City of Kalispell Building Department, Current Year Building Permits",
+      "attribution_url": "https://www.kalispell.com/614/Building",
+      "source_url": "https://services6.arcgis.com/o8tYBvi7zCbkyszZ/arcgis/rest/services/Building_Permits/FeatureServer/1",
+      "adapter": "arcgis",
+      "oid_field": "OBJECTID",
+      "id_field": "PermitNumber",
+      "date_field": "DateIssued",
+      "date_format": "epoch_ms_utc_date",
+      "date_timezone": "America/Denver",
+      "source_link_raw_id": true,
+      "where": "BuildingUse = 'Single Family Residence' AND ClassOfWork = 'SFR-NEW'",
+      "window_days": 30,
+      "page_size": 4,
+      "classification_fallback": "SINGLE_FAMILY",
+      "fields": {
+        "address": "Address",
+        "permit_type": "BuildingUse",
+        "valuation": "ProjectValue"
+      },
+      "scope": "City of Kalispell Current Year Building Permits map, rolling 30-day issue window. Covers the City's SFR-NEW and Single Family Residence codes, which include some new townhouses. Uses the official date-only DateIssued field. Excludes remodels, trade permits, commercial and other map work classes. The map does not supply reliable contractor or current inspection status. The collector retains permits observed before current-year rollover.",
+      "controls": [
+        {
+          "id": "R26-186",
+          "date": "2026-11-16"
+        },
+        {
+          "id": "R26-203",
+          "date": "2026-11-24"
+        },
+        {
+          "id": "R26-204",
+          "date": "2026-11-24"
+        }
+      ],
+      "excluded_ids": [
+        "C25-023",
+        "R26-214",
+        "C26-043"
+      ]
+    }
   ]
 }
