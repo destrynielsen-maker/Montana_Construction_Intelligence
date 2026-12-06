@@ -4,6 +4,8 @@ The first collector covers Bozeman. City of Bozeman building permits in the City
 
 The [City of Kalispell Current Year Building Permits map](https://services6.arcgis.com/o8tYBvi7zCbkyszZ/arcgis/rest/services/Building_Permits/FeatureServer/1) adds new primary residences from the city's SFR-NEW work class in a 30-day window. That class includes some attached townhouses. The collector preserves the city's issue date as published and reports Kalispell's source health separately.
 
+[Missoula’s Permit Atlas](https://www.ci.missoula.mt.us/3268/Research-a-Property) adds a 45-day sample of currently issued residential primary permits with explicit `NEW TOWNHOME` work descriptions. The [city's October and November 2026 reports](https://www.ci.missoula.mt.us/Archive.aspx?AMID=191) independently confirmed the reported issue dates. The classification stays broad residential because the Atlas leaves detached or attached subtype, unit count and builder unverified. Records remain available after a later status change.
+
 - [Dashboard](https://destrynielsen-maker.github.io/Montana_Construction_Intelligence/)
 - [Permit JSON](https://destrynielsen-maker.github.io/Montana_Construction_Intelligence/data/permits.json)
 - [Permit CSV](https://destrynielsen-maker.github.io/Montana_Construction_Intelligence/data/permits.csv)
