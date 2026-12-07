@@ -4,6 +4,7 @@ import unittest
 from unittest.mock import Mock, patch
 
 from billings_weekly import NEW_APARTMENTS, NEW_HOMES, archive_reports, parse_report, read_reports
+from collect import make_health
 
 
 HEADER = "Permit Number  Building Use  Application Type  Date Issued  Permit Address  Owner Name  Contractor Name  Project Name  Total Valuation"
@@ -73,3 +74,24 @@ class BillingsWeeklyTests(unittest.TestCase):
         self.assertEqual(coverage, {
             "start": date(2026, 11, 20), "latest": date(2026, 11, 25), "end": WEEK,
         })
+
+    def test_source_failure_preserves_the_latest_report_date_and_eligible_date(self):
+        config = {
+            "state": "MT", "issuer": "Billings", "adapter": "billings_weekly_pdf",
+            "attribution": "City of Billings", "source_url": "https://www.billingsmt.gov/Archive.aspx",
+            "scope": "Billings weekly issued permits",
+        }
+        rows = {"MT:BILLINGS:PR2600346": {"issue_date": "2026-11-23"}}
+        report_coverage = {"start": date(2026, 11, 4), "end": WEEK, "latest": date(2026, 11, 25)}
+        start, end = date(2026, 11, 3), date(2026, 12, 7)
+        first, second = "2026-12-07T14:37:00+00:00", "2026-12-07T22:37:00+00:00"
+        success = make_health(config, {}, rows, rows, start, end, first, None, report_coverage)
+        failure = make_health(config, success, rows, {}, start, end, second, "PDF unavailable")
+        self.assertEqual(success["latest_official_record_date"], "2026-11-25")
+        self.assertEqual(success["latest_collected_record_date"], "2026-11-23")
+        self.assertEqual(failure["latest_official_record_date"], "2026-11-25")
+        self.assertEqual(failure["latest_collected_record_date"], "2026-11-23")
+        self.assertEqual(failure["coverage_end"], "2026-11-28")
+        self.assertEqual(failure["last_successful_refresh"], first)
+        self.assertEqual(failure["last_attempt_at"], second)
+        self.assertEqual(failure["retained_count"], 1)

@@ -39,6 +39,91 @@
   "additional_sources": [
     {
       "state": "MT",
+      "issuer": "Kalispell",
+      "city": "Kalispell",
+      "county": "Flathead",
+      "attribution": "City of Kalispell Building Department, Current Year Building Permits",
+      "attribution_url": "https://www.kalispell.com/614/Building",
+      "source_url": "https://services6.arcgis.com/o8tYBvi7zCbkyszZ/arcgis/rest/services/Building_Permits/FeatureServer/1",
+      "adapter": "arcgis",
+      "oid_field": "OBJECTID",
+      "id_field": "PermitNumber",
+      "date_field": "DateIssued",
+      "date_format": "epoch_ms_utc_date",
+      "date_timezone": "America/Denver",
+      "source_link_raw_id": true,
+      "where": "BuildingUse = 'Single Family Residence' AND ClassOfWork = 'SFR-NEW'",
+      "window_days": 30,
+      "page_size": 4,
+      "classification_fallback": "SINGLE_FAMILY",
+      "fields": {
+        "address": "Address",
+        "permit_type": "BuildingUse",
+        "valuation": "ProjectValue"
+      },
+      "scope": "City of Kalispell Current Year Building Permits map, rolling 30-day issue window. Covers the City's SFR-NEW and Single Family Residence codes, which include some new townhouses. Uses the official date-only DateIssued field. Excludes remodels, trade permits, commercial and other map work classes. The map does not supply reliable contractor or current inspection status. The collector retains permits observed before current-year rollover.",
+      "controls": [
+        {
+          "id": "R26-186",
+          "date": "2026-11-16"
+        },
+        {
+          "id": "R26-203",
+          "date": "2026-11-24"
+        },
+        {
+          "id": "R26-204",
+          "date": "2026-11-24"
+        }
+      ],
+      "excluded_ids": [
+        "C25-023",
+        "R26-214",
+        "C26-043"
+      ]
+    },
+    {
+      "state": "MT",
+      "issuer": "Missoula",
+      "city": "Missoula",
+      "county": "Missoula",
+      "attribution": "City of Missoula Permit Atlas, issued residential projects with NEW TOWNHOME descriptions",
+      "attribution_url": "https://www.ci.missoula.mt.us/Archive.aspx?AMID=191",
+      "source_url": "https://services.arcgis.com/HfwHS0BxZBQ1E5DY/arcgis/rest/services/AddressesWithPermits_mso/FeatureServer/0",
+      "adapter": "arcgis",
+      "oid_field": "OBJECTID",
+      "id_field": "RecordID",
+      "date_field": "RecordStatusDate",
+      "date_format": "epoch_ms_utc_date",
+      "date_timezone": "America/Denver",
+      "window_days": 45,
+      "where": "SERV_PROV_CODE='MISSOULA' AND B1_PER_GROUP='Building' AND B1_PER_TYPE='Residential Construction' AND RecordStatus='Issued' AND RecordID LIKE '%-MSS-RES-%' AND (UPPER(DescriptionOfWork) LIKE 'NEW TOWNHOME/%' OR UPPER(DescriptionOfWork) LIKE 'NEW TOWNHOME /%') AND UPPER(DescriptionOfWork) NOT LIKE '%ADU%' AND UPPER(DescriptionOfWork) NOT LIKE '%ADDITION%' AND UPPER(DescriptionOfWork) NOT LIKE '%REMODEL%' AND UPPER(DescriptionOfWork) NOT LIKE '%REPAIR%' AND UPPER(DescriptionOfWork) NOT LIKE '%REVISION%' AND UPPER(DescriptionOfWork) NOT LIKE '%REV %'",
+      "filter_values": {
+        "SERV_PROV_CODE": [
+          "MISSOULA"
+        ],
+        "B1_PER_GROUP": [
+          "Building"
+        ],
+        "B1_PER_TYPE": [
+          "Residential Construction"
+        ],
+        "RecordStatus": [
+          "Issued"
+        ]
+      },
+      "page_size": 4,
+      "classification_fallback": "RESIDENTIAL",
+      "fields": {
+        "address": "FullAddress",
+        "description": "DescriptionOfWork",
+        "permit_type": "RecordName",
+        "source_status": "RecordStatus"
+      },
+      "scope": "City of Missoula Permit Atlas currently Issued residential construction records with an explicit NEW TOWNHOME work description and date, over a rolling 45-day window. The date of current issued status was matched against the City's October and November 2026 permit reports. This is a scoped new-residential sample. Detached or attached subtype, units and builder are unverified. Coverage excludes work descriptions with additions, accessory units, remodels, repairs or revisions. Previously published permits are retained when the source moves them to another status."
+    },
+    {
+      "state": "MT",
       "issuer": "Billings",
       "city": "Billings",
       "attribution": "City of Billings Building Division Weekly Permits Issued",
@@ -66,12 +151,12 @@
         "contractor": "contractor",
         "valuation": "valuation"
       },
-      "scope": "City-issued building permits in dated weekly PDFs. Includes the City's new residential categories and commercial only where the source project description confirms ground-up building work. Trade, additions, remodeling, accessory structures, the county outside Billings, and unpublished weeks are outside coverage. Source dates reflect the City reports.",
-      "control": {
-        "id": "PR2600346",
-        "date": "2026-11-23"
-      },
+      "scope": "City-issued building permits in dated weekly PDFs. Includes the City's new residential categories and commercial where the source project description confirms ground-up building work. Trade, additions, remodeling, accessory structures, the county outside Billings, and unpublished weeks are outside coverage. Source dates reflect the City reports.",
       "controls": [
+        {
+          "id": "PR2600346",
+          "date": "2026-11-23"
+        },
         {
           "id": "PR2603717",
           "date": "2026-11-04"

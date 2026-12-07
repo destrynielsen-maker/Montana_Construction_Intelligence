@@ -112,6 +112,11 @@ def official_date(value, config, civil_timezone):
     date_format = config.get("date_format", "iso")
     if date_format == "epoch_ms":
         return datetime.fromtimestamp(int(value) / 1000, civil_timezone).date()
+    if date_format == "epoch_ms_utc_date":
+        stamp = datetime.fromtimestamp(int(value) / 1000, timezone.utc)
+        if stamp.time() != time.min:
+            raise ValueError("An official date-only field was no longer encoded at UTC midnight")
+        return stamp.date()
     if date_format == "iso":
         return date.fromisoformat(str(value).strip()[:10])
     return datetime.strptime(str(value).strip(), date_format).date()
@@ -251,6 +256,7 @@ def normalize(config, source, row, issued):
     classification = config.get("classification_by_value", {}).get(
         cl_value, config.get("classification_fallback")
     )
+    source_number = str(row[config["id_field"]]) if config.get("source_link_raw_id") else number
     return {
         "key": f"{state}:{issuer.upper()}:{number.upper()}",
         "state": state,
@@ -266,7 +272,7 @@ def normalize(config, source, row, issued):
         "classification": classification,
         **facts,
         "source_name": config["attribution"],
-        "source_url": detail_url(config, source, number),
+        "source_url": detail_url(config, source, source_number),
     }
 
 
@@ -276,11 +282,11 @@ def pull(config, start, end, civil_timezone, coverage=None):
     if adapter == "billings_weekly_pdf":
         from billings_weekly import read_reports
 
-        records = read_reports(config, start, end, request, {} if coverage is None else coverage)
+        source_rows = read_reports(config, start, end, request, {} if coverage is None else coverage)
     else:
-        records = readers[adapter](config, start, end)
+        source_rows = readers[adapter](config, start, end)
     accepted = {}
-    for raw, source in records:
+    for raw, source in source_rows:
         issued = official_date(raw[config["date_field"]], config, civil_timezone)
         if issued is None or not start <= issued <= end:
             continue
@@ -293,8 +299,10 @@ def pull(config, start, end, civil_timezone, coverage=None):
 
 
 def check_controls(config, collected, start, end):
-    controls = [config["control"]] if config.get("control") else []
-    for control in (*controls, *config.get("controls", [])):
+    controls = list(config.get("controls", []))
+    if config.get("control"):
+        controls.append(config["control"])
+    for control in controls:
         issue = date.fromisoformat(control["date"])
         if start <= issue <= end:
             key = f"{config['state']}:{config['issuer'].upper()}:{control['id'].upper()}"
@@ -332,10 +340,13 @@ def latest(rows):
 
 def make_health(config, previous, retained, collected, start, end, now, error, coverage=None):
     coverage = coverage or {}
-    official = coverage.get("latest") if not error else None
-    latest_date = official.isoformat() if official is not None else latest(retained)
-    if error:
-        latest_date = previous.get("latest_official_record_date") or latest_date
+    latest_date = latest(retained)
+    if config["adapter"] == "billings_weekly_pdf":
+        source_date = coverage.get("latest") if not error else None
+        if source_date:
+            latest_date = source_date.isoformat()
+        else:
+            latest_date = previous.get("latest_official_record_date") or latest_date
     days_old = (end - date.fromisoformat(latest_date)).days if latest_date else None
     stale_days = config.get("freshness_days", 45)
     freshness = "unknown" if days_old is None else "stale" if days_old > stale_days else "fresh"
@@ -413,6 +424,11 @@ def publish(public, data, config, rows, health):
     write_feeds(public / "feeds", feed_config, rows, health[0]["source_url"])
     dashboard = Path(__file__).with_name("dashboard.html")
     write_text(public / "index.html", dashboard.read_text(encoding="utf-8"))
+    assets = dashboard.with_name("dashboard-assets")
+    for name in (
+        "permit-appearance-v1.js", "permit-ui-v1.css", "permit-ui-v1.js", "issued-dashboard-v1.js",
+    ):
+        write_text(public / "assets" / name, (assets / name).read_text(encoding="utf-8"))
 
 
 def configured_sources(config):
