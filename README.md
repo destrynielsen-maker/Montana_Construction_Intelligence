@@ -6,6 +6,8 @@ The [City of Kalispell Current Year Building Permits map](https://services6.arcg
 
 [Missoula’s Permit Atlas](https://www.ci.missoula.mt.us/3268/Research-a-Property) adds a 45-day sample of currently issued residential primary permits with explicit `NEW TOWNHOME` work descriptions. The [city's October and November 2026 reports](https://www.ci.missoula.mt.us/Archive.aspx?AMID=191) independently confirmed the reported issue dates. The classification stays broad residential because the Atlas leaves detached or attached subtype, unit count and builder unverified. Records remain available after a later status change.
 
+Billings collects verified new-building permits from the City's [weekly issued-permit reports](https://www.billingsmt.gov/Archive.aspx). Each PDF must match its printed permit total. The collector uses the official Date Issued column, preserves individual permit numbers for separate buildings, and qualifies commercial records only where the City description confirms ground-up work. The dashboard permit detail links to the official weekly report. Source health shows the report's latest issue date separately from the latest qualifying date.
+
 - [Dashboard](https://destrynielsen-maker.github.io/Montana_Construction_Intelligence/)
 - [Permit JSON](https://destrynielsen-maker.github.io/Montana_Construction_Intelligence/data/permits.json)
 - [Permit CSV](https://destrynielsen-maker.github.io/Montana_Construction_Intelligence/data/permits.csv)

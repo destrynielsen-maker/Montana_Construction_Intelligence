@@ -121,6 +121,51 @@
         "source_status": "RecordStatus"
       },
       "scope": "City of Missoula Permit Atlas currently Issued residential construction records with an explicit NEW TOWNHOME work description and date, over a rolling 45-day window. The date of current issued status was matched against the City's October and November 2026 permit reports. This is a scoped new-residential sample. Detached or attached subtype, units and builder are unverified. Coverage excludes work descriptions with additions, accessory units, remodels, repairs or revisions. Previously published permits are retained when the source moves them to another status."
+    },
+    {
+      "state": "MT",
+      "issuer": "Billings",
+      "city": "Billings",
+      "attribution": "City of Billings Building Division Weekly Permits Issued",
+      "attribution_url": "https://www.billingsmt.gov/67/Building",
+      "source_url": "https://www.billingsmt.gov/Archive.aspx",
+      "adapter": "billings_weekly_pdf",
+      "id_field": "number",
+      "date_field": "issued",
+      "date_format": "iso",
+      "date_timezone": "America/Denver",
+      "window_days": 35,
+      "freshness_days": 14,
+      "classification_field": "classification",
+      "classification_by_value": {
+        "SINGLE_FAMILY": "SINGLE_FAMILY",
+        "RESIDENTIAL": "RESIDENTIAL",
+        "MULTIFAMILY": "MULTIFAMILY",
+        "COMMERCIAL": "COMMERCIAL"
+      },
+      "fields": {
+        "address": "address",
+        "project_name": "project_name",
+        "permit_type": "permit_type",
+        "source_status": "source_status",
+        "contractor": "contractor",
+        "valuation": "valuation"
+      },
+      "scope": "City-issued building permits in dated weekly PDFs. Includes the City's new residential categories and commercial where the source project description confirms ground-up building work. Trade, additions, remodeling, accessory structures, the county outside Billings, and unpublished weeks are outside coverage. Source dates reflect the City reports.",
+      "controls": [
+        {
+          "id": "PR2600346",
+          "date": "2026-11-23"
+        },
+        {
+          "id": "PR2603717",
+          "date": "2026-11-04"
+        }
+      ],
+      "excluded_ids": [
+        "PR2600349",
+        "BP-24-03389"
+      ]
     }
   ]
 }
