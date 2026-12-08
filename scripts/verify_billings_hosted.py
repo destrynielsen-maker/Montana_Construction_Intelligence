@@ -86,14 +86,21 @@ def verify_outputs(public, baseline, preview):
         verify(actual == expected, f"Hosted {name} RSS disagrees with the expected IDs, dates or evidence")
 
 
-def verify_failed_refresh(config, data, public, preview):
+def verify_failed_refresh(config, data, public, preview, issuer):
     before = preview["permits"]
     before_health = collect.previous_sources(collect.load_json(data / "source-health.json", {}))
     observed = datetime.fromisoformat(preview["generated_at"]) + timedelta(seconds=1)
 
-    def replay(source, *_):
-        if source["issuer"] == "Billings":
-            raise OSError("isolated Billings PDF read failure")
+    def replay(source, start, end, civil_timezone, coverage=None):
+        if source["issuer"] == issuer:
+            raise OSError(f"isolated {issuer} PDF read failure")
+        if coverage is not None:
+            health = before_health[source["issuer"]]
+            coverage.update(
+                start=date.fromisoformat(health["coverage_start"]),
+                end=date.fromisoformat(health["coverage_end"]),
+                latest=date.fromisoformat(health["latest_official_record_date"]),
+            )
         return {
             row["key"]: {key: value for key, value in row.items() if key not in HISTORY_FIELDS}
             for row in before if row["issuer"] == source["issuer"]
@@ -110,21 +117,21 @@ def verify_failed_refresh(config, data, public, preview):
         after_health = collect.previous_sources(result)
         after = collect.load_json(copied_public / "data/permits.json", {})["permits"]
         verify([identity(row) for row in before] == [identity(row) for row in after],
-               "An isolated Billings failure changed retained Montana identities")
-        verify([row for row in before if row["issuer"] == "Billings"] ==
-               [row for row in after if row["issuer"] == "Billings"],
-               "An isolated Billings failure changed its last successful records")
-        current = after_health["Billings"]
+               f"An isolated {issuer} failure changed retained Montana identities")
+        verify([row for row in before if row["issuer"] == issuer] ==
+               [row for row in after if row["issuer"] == issuer],
+               f"An isolated {issuer} failure changed its last successful records")
+        current = after_health[issuer]
         verify(current["status"] == "failed" and all(
-            row["status"] == "successful" for name, row in after_health.items() if name != "Billings"
-        ), "The simulated failure was not isolated to Billings")
+            row["status"] == "successful" for name, row in after_health.items() if name != issuer
+        ), f"The simulated failure was not isolated to {issuer}")
         for field in ("last_successful_refresh", "latest_official_record_date", "latest_collected_record_date",
                       "coverage_start", "coverage_end", "retained_count"):
-            verify(current[field] == before_health["Billings"][field], f"A failed Billings refresh changed {field}")
+            verify(current[field] == before_health[issuer][field], f"A failed {issuer} refresh changed {field}")
         for name in collect.FEEDS:
             relative = f"feeds/{name}.xml"
             verify((public / relative).read_bytes() == (copied_public / relative).read_bytes(),
-                   f"A failed Billings refresh changed {name} RSS")
+                   f"A failed {issuer} refresh changed {name} RSS")
         return len(after)
 
 
@@ -139,11 +146,14 @@ def main():
     baseline = collect.load_json(Path("data/permits.json"), {})
     preview = collect.load_json(args.public / "data/permits.json", {})
     verify_outputs(args.public, baseline, preview)
-    retained = verify_failed_refresh(config, args.data, args.public, preview)
+    retained = {
+        issuer: verify_failed_refresh(config, args.data, args.public, preview, issuer)
+        for issuer in ("Billings", "Great Falls")
+    }
     print(json.dumps({
         "official_report_counts": reports, "total_official_issues": sum(reports.values()),
         "qualifying_permits": QUALIFYING, "previous_records": len(baseline["permits"]),
-        "records_retained_after_isolated_billings_failure": retained,
+        "records_retained_after_each_isolated_failure": retained,
     }))
 
 
