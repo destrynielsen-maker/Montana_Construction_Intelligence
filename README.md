@@ -1,5 +1,7 @@
 # Montana Construction Intelligence
 
+Great Falls' [official Building Permit Statistics](https://greatfallsmt.gov/626/Building-Permit-Statistics) includes monthly row-level permit fee listings. The collector reads the latest two complete published issue months for new primary single-family homes and multifamily buildings. Published evidence links open the relevant report page. Use the source-health coverage dates to see which months have been published.
+
 The first collector covers Bozeman. City of Bozeman building permits in the City's new-residential work category with an explicit issue date. Covers the 1–2 family class, which includes new accessory dwelling units, and the multifamily building class. Supplemental trades, commercial work and the rest of Gallatin County are outside this configuration.
 
 The [City of Kalispell Current Year Building Permits map](https://services6.arcgis.com/o8tYBvi7zCbkyszZ/arcgis/rest/services/Building_Permits/FeatureServer/1) adds new primary residences from the city's SFR-NEW work class in a 30-day window. That class includes some attached townhouses. The collector preserves the city's issue date as published and reports Kalispell's source health separately.

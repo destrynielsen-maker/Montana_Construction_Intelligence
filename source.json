@@ -166,6 +166,40 @@
         "PR2600349",
         "BP-24-03389"
       ]
+    },
+    {
+      "state": "MT",
+      "issuer": "Great Falls",
+      "city": "Great Falls",
+      "county": "Cascade",
+      "attribution": "City of Great Falls Building Safety, Monthly Permit Fee Listings",
+      "source_url": "https://greatfallsmt.gov/626/Building-Permit-Statistics",
+      "adapter": "great_falls_monthly_pdf",
+      "id_field": "number",
+      "date_field": "issued",
+      "date_format": "iso",
+      "date_timezone": "America/Denver",
+      "window_days": 90,
+      "freshness_days": 35,
+      "classification_field": "classification",
+      "classification_by_value": {
+        "SINGLE_FAMILY": "SINGLE_FAMILY",
+        "MULTIFAMILY": "MULTIFAMILY"
+      },
+      "fields": {
+        "address": "address",
+        "description": "description",
+        "permit_type": "permit_type",
+        "source_status": "source_status",
+        "contractor": "contractor",
+        "valuation": "valuation"
+      },
+      "scope": "City of Great Falls' two latest complete published issue-date months, scoped to new single-family homes and multifamily buildings with a confirmed structural permit and Great Falls jobsite. ADUs, accessory and partial work, trades, occupancy certificates and permits outside the City are excluded. The latest qualifying issue date and published month coverage are tracked separately.",
+      "controls": [
+        {"id": "BLDR-01018877-2026", "date": "2026-11-18"},
+        {"id": "BLDC-01017878-2026", "date": "2026-10-27"}
+      ],
+      "excluded_ids": ["BLDC-01018461-2026", "BLDR-01018589-2026", "CO-01019019-2026"]
     }
   ]
 }

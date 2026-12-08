@@ -283,6 +283,10 @@ def pull(config, start, end, civil_timezone, coverage=None):
         from billings_weekly import read_reports
 
         source_rows = read_reports(config, start, end, request, {} if coverage is None else coverage)
+    elif adapter == "great_falls_monthly_pdf":
+        from great_falls_monthly import read_reports
+
+        source_rows = read_reports(config, start, end, request, {} if coverage is None else coverage)
     else:
         source_rows = readers[adapter](config, start, end)
     accepted = {}
@@ -464,11 +468,14 @@ def run(config, data, public, as_of=None, acceptance=False, timestamp=None):
         error = None
         coverage = {}
         try:
-            if source["adapter"] == "billings_weekly_pdf":
+            if source["adapter"] in {"billings_weekly_pdf", "great_falls_monthly_pdf"}:
                 collected = pull(source, start, end, civil_timezone, coverage)
             else:
                 collected = pull(source, start, end, civil_timezone)
-            check_controls(source, collected, start, end)
+            if source["adapter"] == "great_falls_monthly_pdf":
+                check_controls(source, collected, max(start, coverage["start"]), coverage["end"])
+            else:
+                check_controls(source, collected, start, end)
         except (OSError, KeyError, ValueError, RuntimeError, csv.Error) as failure:
             if acceptance or not history_path.is_file():
                 raise RuntimeError(f"Official collection failed for {issuer}: {failure}") from failure

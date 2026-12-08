@@ -46,6 +46,9 @@
     // Civic Access links identify an individual permit by its official detail UUID.
     if (/^#\/permit\/[a-f0-9]{8}-(?:[a-f0-9]{4}-){3}[a-f0-9]{12}\/?$/i.test(url.hash)) return url.href;
 
+    if (record.issuer === 'Great Falls' && url.origin === 'https://greatfallsmt.gov'
+        && /^\/DocumentCenter\/View\/\d+\//i.test(url.pathname) && /^#page=[1-9]\d*$/.test(url.hash)) return url.href;
+
     // These query links were assembled by the collectors for one exact permit.
     const arcgis = /\/(?:FeatureServer|MapServer)\/\d+\/query\/?$/i.test(url.pathname);
     const socrata = /\/resource\/[a-z0-9]{4}-[a-z0-9]{4}\.json$/i.test(url.pathname);
