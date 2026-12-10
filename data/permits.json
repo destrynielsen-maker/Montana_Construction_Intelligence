@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "state": "MT",
-  "generated_at": "2026-12-10T14:42:28+00:00",
+  "generated_at": "2026-12-10T22:40:42+00:00",
   "permits": [
     {
       "key": "MT:BOZEMAN:2600040979",
@@ -29,7 +29,7 @@
       "source_name": "City of Bozeman Community Development, Building Permit Data Dashboard",
       "source_url": "https://services3.arcgis.com/f4hk1qcfxRJ0L2BU/arcgis/rest/services/BP_Comm_Dev_Report_Data_view/FeatureServer/0/query?f=pjson&where=PERMIT_NUMBER+%3D+%272600040979%27&outFields=APPLICATION_DESC%2CLOCATION%2CNew_Dwelling_Units%2COBJECTID%2CPERMIT_ISSUE_DATE%2CPERMIT_NUMBER%2CPERMIT_STATUS%2CPERMIT_TYPE%2CVALUATION&returnGeometry=false",
       "first_observed_at": "2026-12-08T22:38:23+00:00",
-      "last_observed_at": "2026-12-10T14:42:28+00:00",
+      "last_observed_at": "2026-12-10T22:40:42+00:00",
       "revisions": []
     },
     {
@@ -58,7 +58,7 @@
       "source_name": "City of Billings Building Division Weekly Permits Issued",
       "source_url": "https://www.billingsmt.gov/Archive/ViewFile/Item/19957",
       "first_observed_at": "2026-12-07T22:38:10+00:00",
-      "last_observed_at": "2026-12-10T14:42:28+00:00",
+      "last_observed_at": "2026-12-10T22:40:42+00:00",
       "revisions": []
     },
     {
@@ -87,7 +87,7 @@
       "source_name": "City of Kalispell Building Department, Current Year Building Permits",
       "source_url": "https://services6.arcgis.com/o8tYBvi7zCbkyszZ/arcgis/rest/services/Building_Permits/FeatureServer/1/query?f=pjson&where=PermitNumber+%3D+%27R26-160%0D%0A%27&outFields=Address%2CBuildingUse%2CDateIssued%2COBJECTID%2CPermitNumber%2CProjectValue&returnGeometry=false",
       "first_observed_at": "2026-12-07T22:38:10+00:00",
-      "last_observed_at": "2026-12-10T14:42:28+00:00",
+      "last_observed_at": "2026-12-10T22:40:42+00:00",
       "revisions": []
     },
     {
@@ -116,7 +116,7 @@
       "source_name": "City of Billings Building Division Weekly Permits Issued",
       "source_url": "https://www.billingsmt.gov/Archive/ViewFile/Item/19957",
       "first_observed_at": "2026-12-07T22:38:10+00:00",
-      "last_observed_at": "2026-12-10T14:42:28+00:00",
+      "last_observed_at": "2026-12-10T22:40:42+00:00",
       "revisions": []
     },
     {
@@ -145,7 +145,7 @@
       "source_name": "City of Billings Building Division Weekly Permits Issued",
       "source_url": "https://www.billingsmt.gov/Archive/ViewFile/Item/19957",
       "first_observed_at": "2026-12-07T22:38:10+00:00",
-      "last_observed_at": "2026-12-10T14:42:28+00:00",
+      "last_observed_at": "2026-12-10T22:40:42+00:00",
       "revisions": []
     },
     {
@@ -174,7 +174,7 @@
       "source_name": "City of Billings Building Division Weekly Permits Issued",
       "source_url": "https://www.billingsmt.gov/Archive/ViewFile/Item/19957",
       "first_observed_at": "2026-12-07T22:38:10+00:00",
-      "last_observed_at": "2026-12-10T14:42:28+00:00",
+      "last_observed_at": "2026-12-10T22:40:42+00:00",
       "revisions": []
     },
     {
@@ -203,7 +203,7 @@
       "source_name": "City of Bozeman Community Development, Building Permit Data Dashboard",
       "source_url": "https://services3.arcgis.com/f4hk1qcfxRJ0L2BU/arcgis/rest/services/BP_Comm_Dev_Report_Data_view/FeatureServer/0/query?f=pjson&where=PERMIT_NUMBER+%3D+%272600040921%27&outFields=APPLICATION_DESC%2CLOCATION%2CNew_Dwelling_Units%2COBJECTID%2CPERMIT_ISSUE_DATE%2CPERMIT_NUMBER%2CPERMIT_STATUS%2CPERMIT_TYPE%2CVALUATION&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:47+00:00",
-      "last_observed_at": "2026-12-10T14:42:28+00:00",
+      "last_observed_at": "2026-12-10T22:40:42+00:00",
       "revisions": []
     },
     {
@@ -232,7 +232,7 @@
       "source_name": "City of Kalispell Building Department, Current Year Building Permits",
       "source_url": "https://services6.arcgis.com/o8tYBvi7zCbkyszZ/arcgis/rest/services/Building_Permits/FeatureServer/1/query?f=pjson&where=PermitNumber+%3D+%27R26-217%27&outFields=Address%2CBuildingUse%2CDateIssued%2COBJECTID%2CPermitNumber%2CProjectValue&returnGeometry=false",
       "first_observed_at": "2026-12-05T22:52:43+00:00",
-      "last_observed_at": "2026-12-10T14:42:28+00:00",
+      "last_observed_at": "2026-12-10T22:40:42+00:00",
       "revisions": []
     },
     {
@@ -261,7 +261,7 @@
       "source_name": "City of Kalispell Building Department, Current Year Building Permits",
       "source_url": "https://services6.arcgis.com/o8tYBvi7zCbkyszZ/arcgis/rest/services/Building_Permits/FeatureServer/1/query?f=pjson&where=PermitNumber+%3D+%27R26-216%27&outFields=Address%2CBuildingUse%2CDateIssued%2COBJECTID%2CPermitNumber%2CProjectValue&returnGeometry=false",
       "first_observed_at": "2026-12-05T22:52:43+00:00",
-      "last_observed_at": "2026-12-10T14:42:28+00:00",
+      "last_observed_at": "2026-12-10T22:40:42+00:00",
       "revisions": []
     },
     {
@@ -290,7 +290,7 @@
       "source_name": "City of Billings Building Division Weekly Permits Issued",
       "source_url": "https://www.billingsmt.gov/Archive/ViewFile/Item/19957",
       "first_observed_at": "2026-12-07T22:38:10+00:00",
-      "last_observed_at": "2026-12-10T14:42:28+00:00",
+      "last_observed_at": "2026-12-10T22:40:42+00:00",
       "revisions": []
     },
     {
@@ -319,7 +319,7 @@
       "source_name": "City of Kalispell Building Department, Current Year Building Permits",
       "source_url": "https://services6.arcgis.com/o8tYBvi7zCbkyszZ/arcgis/rest/services/Building_Permits/FeatureServer/1/query?f=pjson&where=PermitNumber+%3D+%27R26-204%27&outFields=Address%2CBuildingUse%2CDateIssued%2COBJECTID%2CPermitNumber%2CProjectValue&returnGeometry=false",
       "first_observed_at": "2026-12-05T22:52:43+00:00",
-      "last_observed_at": "2026-12-10T14:42:28+00:00",
+      "last_observed_at": "2026-12-10T22:40:42+00:00",
       "revisions": []
     },
     {
@@ -348,7 +348,7 @@
       "source_name": "City of Kalispell Building Department, Current Year Building Permits",
       "source_url": "https://services6.arcgis.com/o8tYBvi7zCbkyszZ/arcgis/rest/services/Building_Permits/FeatureServer/1/query?f=pjson&where=PermitNumber+%3D+%27R26-203%0D%0A%27&outFields=Address%2CBuildingUse%2CDateIssued%2COBJECTID%2CPermitNumber%2CProjectValue&returnGeometry=false",
       "first_observed_at": "2026-12-05T22:52:43+00:00",
-      "last_observed_at": "2026-12-10T14:42:28+00:00",
+      "last_observed_at": "2026-12-10T22:40:42+00:00",
       "revisions": []
     },
     {
@@ -377,7 +377,7 @@
       "source_name": "City of Billings Building Division Weekly Permits Issued",
       "source_url": "https://www.billingsmt.gov/Archive/ViewFile/Item/19940",
       "first_observed_at": "2026-12-07T09:33:24+00:00",
-      "last_observed_at": "2026-12-10T14:42:28+00:00",
+      "last_observed_at": "2026-12-10T22:40:42+00:00",
       "revisions": []
     },
     {
@@ -406,7 +406,7 @@
       "source_name": "City of Billings Building Division Weekly Permits Issued",
       "source_url": "https://www.billingsmt.gov/Archive/ViewFile/Item/19940",
       "first_observed_at": "2026-12-07T09:33:24+00:00",
-      "last_observed_at": "2026-12-10T14:42:28+00:00",
+      "last_observed_at": "2026-12-10T22:40:42+00:00",
       "revisions": []
     },
     {
@@ -435,7 +435,7 @@
       "source_name": "City of Billings Building Division Weekly Permits Issued",
       "source_url": "https://www.billingsmt.gov/Archive/ViewFile/Item/19940",
       "first_observed_at": "2026-12-07T09:33:24+00:00",
-      "last_observed_at": "2026-12-10T14:42:28+00:00",
+      "last_observed_at": "2026-12-10T22:40:42+00:00",
       "revisions": []
     },
     {
@@ -464,7 +464,7 @@
       "source_name": "City of Kalispell Building Department, Current Year Building Permits",
       "source_url": "https://services6.arcgis.com/o8tYBvi7zCbkyszZ/arcgis/rest/services/Building_Permits/FeatureServer/1/query?f=pjson&where=PermitNumber+%3D+%27R26-180%27&outFields=Address%2CBuildingUse%2CDateIssued%2COBJECTID%2CPermitNumber%2CProjectValue&returnGeometry=false",
       "first_observed_at": "2026-12-05T22:52:43+00:00",
-      "last_observed_at": "2026-12-10T14:42:28+00:00",
+      "last_observed_at": "2026-12-10T22:40:42+00:00",
       "revisions": []
     },
     {
@@ -493,7 +493,7 @@
       "source_name": "City of Kalispell Building Department, Current Year Building Permits",
       "source_url": "https://services6.arcgis.com/o8tYBvi7zCbkyszZ/arcgis/rest/services/Building_Permits/FeatureServer/1/query?f=pjson&where=PermitNumber+%3D+%27R26-215%27&outFields=Address%2CBuildingUse%2CDateIssued%2COBJECTID%2CPermitNumber%2CProjectValue&returnGeometry=false",
       "first_observed_at": "2026-12-05T22:52:43+00:00",
-      "last_observed_at": "2026-12-10T14:42:28+00:00",
+      "last_observed_at": "2026-12-10T22:40:42+00:00",
       "revisions": []
     },
     {
@@ -522,7 +522,7 @@
       "source_name": "City of Great Falls Building Safety, Monthly Permit Fee Listings",
       "source_url": "https://greatfallsmt.gov/DocumentCenter/View/15007/2026-Current-Permit-Valuations#page=305",
       "first_observed_at": "2026-12-08T06:51:09+00:00",
-      "last_observed_at": "2026-12-10T14:42:28+00:00",
+      "last_observed_at": "2026-12-10T22:40:42+00:00",
       "revisions": []
     },
     {
@@ -551,7 +551,7 @@
       "source_name": "City of Kalispell Building Department, Current Year Building Permits",
       "source_url": "https://services6.arcgis.com/o8tYBvi7zCbkyszZ/arcgis/rest/services/Building_Permits/FeatureServer/1/query?f=pjson&where=PermitNumber+%3D+%27R26-191%27&outFields=Address%2CBuildingUse%2CDateIssued%2COBJECTID%2CPermitNumber%2CProjectValue&returnGeometry=false",
       "first_observed_at": "2026-12-05T22:52:43+00:00",
-      "last_observed_at": "2026-12-10T14:42:28+00:00",
+      "last_observed_at": "2026-12-10T22:40:42+00:00",
       "revisions": []
     },
     {
@@ -580,7 +580,7 @@
       "source_name": "City of Kalispell Building Department, Current Year Building Permits",
       "source_url": "https://services6.arcgis.com/o8tYBvi7zCbkyszZ/arcgis/rest/services/Building_Permits/FeatureServer/1/query?f=pjson&where=PermitNumber+%3D+%27R26-211%27&outFields=Address%2CBuildingUse%2CDateIssued%2COBJECTID%2CPermitNumber%2CProjectValue&returnGeometry=false",
       "first_observed_at": "2026-12-05T22:52:43+00:00",
-      "last_observed_at": "2026-12-10T14:42:28+00:00",
+      "last_observed_at": "2026-12-10T22:40:42+00:00",
       "revisions": []
     },
     {
@@ -609,7 +609,7 @@
       "source_name": "City of Kalispell Building Department, Current Year Building Permits",
       "source_url": "https://services6.arcgis.com/o8tYBvi7zCbkyszZ/arcgis/rest/services/Building_Permits/FeatureServer/1/query?f=pjson&where=PermitNumber+%3D+%27R26-186%27&outFields=Address%2CBuildingUse%2CDateIssued%2COBJECTID%2CPermitNumber%2CProjectValue&returnGeometry=false",
       "first_observed_at": "2026-12-05T22:52:43+00:00",
-      "last_observed_at": "2026-12-10T14:42:28+00:00",
+      "last_observed_at": "2026-12-10T22:40:42+00:00",
       "revisions": []
     },
     {
@@ -638,7 +638,7 @@
       "source_name": "City of Bozeman Community Development, Building Permit Data Dashboard",
       "source_url": "https://services3.arcgis.com/f4hk1qcfxRJ0L2BU/arcgis/rest/services/BP_Comm_Dev_Report_Data_view/FeatureServer/0/query?f=pjson&where=PERMIT_NUMBER+%3D+%272600040612%27&outFields=APPLICATION_DESC%2CLOCATION%2CNew_Dwelling_Units%2COBJECTID%2CPERMIT_ISSUE_DATE%2CPERMIT_NUMBER%2CPERMIT_STATUS%2CPERMIT_TYPE%2CVALUATION&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:47+00:00",
-      "last_observed_at": "2026-12-10T14:42:28+00:00",
+      "last_observed_at": "2026-12-10T22:40:42+00:00",
       "revisions": []
     },
     {
@@ -667,7 +667,7 @@
       "source_name": "City of Missoula Permit Atlas, issued residential projects with NEW TOWNHOME descriptions",
       "source_url": "https://services.arcgis.com/HfwHS0BxZBQ1E5DY/arcgis/rest/services/AddressesWithPermits_mso/FeatureServer/0/query?f=pjson&where=RecordID+%3D+%272026-MSS-RES-00399%27&outFields=B1_PER_GROUP%2CB1_PER_TYPE%2CDescriptionOfWork%2CFullAddress%2COBJECTID%2CRecordID%2CRecordName%2CRecordStatus%2CRecordStatusDate%2CSERV_PROV_CODE&returnGeometry=false",
       "first_observed_at": "2026-12-06T20:03:15+00:00",
-      "last_observed_at": "2026-12-10T14:42:28+00:00",
+      "last_observed_at": "2026-12-10T22:40:42+00:00",
       "revisions": []
     },
     {
@@ -696,7 +696,7 @@
       "source_name": "City of Missoula Permit Atlas, issued residential projects with NEW TOWNHOME descriptions",
       "source_url": "https://services.arcgis.com/HfwHS0BxZBQ1E5DY/arcgis/rest/services/AddressesWithPermits_mso/FeatureServer/0/query?f=pjson&where=RecordID+%3D+%272026-MSS-RES-00398%27&outFields=B1_PER_GROUP%2CB1_PER_TYPE%2CDescriptionOfWork%2CFullAddress%2COBJECTID%2CRecordID%2CRecordName%2CRecordStatus%2CRecordStatusDate%2CSERV_PROV_CODE&returnGeometry=false",
       "first_observed_at": "2026-12-06T20:03:15+00:00",
-      "last_observed_at": "2026-12-10T14:42:28+00:00",
+      "last_observed_at": "2026-12-10T22:40:42+00:00",
       "revisions": []
     },
     {
@@ -725,7 +725,7 @@
       "source_name": "City of Missoula Permit Atlas, issued residential projects with NEW TOWNHOME descriptions",
       "source_url": "https://services.arcgis.com/HfwHS0BxZBQ1E5DY/arcgis/rest/services/AddressesWithPermits_mso/FeatureServer/0/query?f=pjson&where=RecordID+%3D+%272026-MSS-RES-00397%27&outFields=B1_PER_GROUP%2CB1_PER_TYPE%2CDescriptionOfWork%2CFullAddress%2COBJECTID%2CRecordID%2CRecordName%2CRecordStatus%2CRecordStatusDate%2CSERV_PROV_CODE&returnGeometry=false",
       "first_observed_at": "2026-12-06T20:03:15+00:00",
-      "last_observed_at": "2026-12-10T14:42:28+00:00",
+      "last_observed_at": "2026-12-10T22:40:42+00:00",
       "revisions": []
     },
     {
@@ -754,7 +754,7 @@
       "source_name": "City of Missoula Permit Atlas, issued residential projects with NEW TOWNHOME descriptions",
       "source_url": "https://services.arcgis.com/HfwHS0BxZBQ1E5DY/arcgis/rest/services/AddressesWithPermits_mso/FeatureServer/0/query?f=pjson&where=RecordID+%3D+%272026-MSS-RES-00396%27&outFields=B1_PER_GROUP%2CB1_PER_TYPE%2CDescriptionOfWork%2CFullAddress%2COBJECTID%2CRecordID%2CRecordName%2CRecordStatus%2CRecordStatusDate%2CSERV_PROV_CODE&returnGeometry=false",
       "first_observed_at": "2026-12-06T20:03:15+00:00",
-      "last_observed_at": "2026-12-10T14:42:28+00:00",
+      "last_observed_at": "2026-12-10T22:40:42+00:00",
       "revisions": []
     },
     {
@@ -812,7 +812,7 @@
       "source_name": "City of Missoula Permit Atlas, issued residential projects with NEW TOWNHOME descriptions",
       "source_url": "https://services.arcgis.com/HfwHS0BxZBQ1E5DY/arcgis/rest/services/AddressesWithPermits_mso/FeatureServer/0/query?f=pjson&where=RecordID+%3D+%272025-MSS-RES-00859%27&outFields=B1_PER_GROUP%2CB1_PER_TYPE%2CDescriptionOfWork%2CFullAddress%2COBJECTID%2CRecordID%2CRecordName%2CRecordStatus%2CRecordStatusDate%2CSERV_PROV_CODE&returnGeometry=false",
       "first_observed_at": "2026-12-06T20:03:15+00:00",
-      "last_observed_at": "2026-12-10T14:42:28+00:00",
+      "last_observed_at": "2026-12-10T22:40:42+00:00",
       "revisions": []
     },
     {
@@ -841,7 +841,7 @@
       "source_name": "City of Missoula Permit Atlas, issued residential projects with NEW TOWNHOME descriptions",
       "source_url": "https://services.arcgis.com/HfwHS0BxZBQ1E5DY/arcgis/rest/services/AddressesWithPermits_mso/FeatureServer/0/query?f=pjson&where=RecordID+%3D+%272025-MSS-RES-00858%27&outFields=B1_PER_GROUP%2CB1_PER_TYPE%2CDescriptionOfWork%2CFullAddress%2COBJECTID%2CRecordID%2CRecordName%2CRecordStatus%2CRecordStatusDate%2CSERV_PROV_CODE&returnGeometry=false",
       "first_observed_at": "2026-12-06T20:03:15+00:00",
-      "last_observed_at": "2026-12-10T14:42:28+00:00",
+      "last_observed_at": "2026-12-10T22:40:42+00:00",
       "revisions": []
     },
     {
@@ -870,7 +870,7 @@
       "source_name": "City of Bozeman Community Development, Building Permit Data Dashboard",
       "source_url": "https://services3.arcgis.com/f4hk1qcfxRJ0L2BU/arcgis/rest/services/BP_Comm_Dev_Report_Data_view/FeatureServer/0/query?f=pjson&where=PERMIT_NUMBER+%3D+%272600041699%27&outFields=APPLICATION_DESC%2CLOCATION%2CNew_Dwelling_Units%2COBJECTID%2CPERMIT_ISSUE_DATE%2CPERMIT_NUMBER%2CPERMIT_STATUS%2CPERMIT_TYPE%2CVALUATION&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:47+00:00",
-      "last_observed_at": "2026-12-10T14:42:28+00:00",
+      "last_observed_at": "2026-12-10T22:40:42+00:00",
       "revisions": []
     },
     {
@@ -899,7 +899,7 @@
       "source_name": "City of Bozeman Community Development, Building Permit Data Dashboard",
       "source_url": "https://services3.arcgis.com/f4hk1qcfxRJ0L2BU/arcgis/rest/services/BP_Comm_Dev_Report_Data_view/FeatureServer/0/query?f=pjson&where=PERMIT_NUMBER+%3D+%272600041576%27&outFields=APPLICATION_DESC%2CLOCATION%2CNew_Dwelling_Units%2COBJECTID%2CPERMIT_ISSUE_DATE%2CPERMIT_NUMBER%2CPERMIT_STATUS%2CPERMIT_TYPE%2CVALUATION&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:47+00:00",
-      "last_observed_at": "2026-12-10T14:42:28+00:00",
+      "last_observed_at": "2026-12-10T22:40:42+00:00",
       "revisions": []
     },
     {
@@ -928,7 +928,7 @@
       "source_name": "City of Bozeman Community Development, Building Permit Data Dashboard",
       "source_url": "https://services3.arcgis.com/f4hk1qcfxRJ0L2BU/arcgis/rest/services/BP_Comm_Dev_Report_Data_view/FeatureServer/0/query?f=pjson&where=PERMIT_NUMBER+%3D+%272600041190%27&outFields=APPLICATION_DESC%2CLOCATION%2CNew_Dwelling_Units%2COBJECTID%2CPERMIT_ISSUE_DATE%2CPERMIT_NUMBER%2CPERMIT_STATUS%2CPERMIT_TYPE%2CVALUATION&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:47+00:00",
-      "last_observed_at": "2026-12-10T14:42:28+00:00",
+      "last_observed_at": "2026-12-10T22:40:42+00:00",
       "revisions": []
     },
     {
@@ -957,7 +957,7 @@
       "source_name": "City of Bozeman Community Development, Building Permit Data Dashboard",
       "source_url": "https://services3.arcgis.com/f4hk1qcfxRJ0L2BU/arcgis/rest/services/BP_Comm_Dev_Report_Data_view/FeatureServer/0/query?f=pjson&where=PERMIT_NUMBER+%3D+%272600041178%27&outFields=APPLICATION_DESC%2CLOCATION%2CNew_Dwelling_Units%2COBJECTID%2CPERMIT_ISSUE_DATE%2CPERMIT_NUMBER%2CPERMIT_STATUS%2CPERMIT_TYPE%2CVALUATION&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:47+00:00",
-      "last_observed_at": "2026-12-10T14:42:28+00:00",
+      "last_observed_at": "2026-12-10T22:40:42+00:00",
       "revisions": []
     },
     {
@@ -986,7 +986,7 @@
       "source_name": "City of Bozeman Community Development, Building Permit Data Dashboard",
       "source_url": "https://services3.arcgis.com/f4hk1qcfxRJ0L2BU/arcgis/rest/services/BP_Comm_Dev_Report_Data_view/FeatureServer/0/query?f=pjson&where=PERMIT_NUMBER+%3D+%272600041177%27&outFields=APPLICATION_DESC%2CLOCATION%2CNew_Dwelling_Units%2COBJECTID%2CPERMIT_ISSUE_DATE%2CPERMIT_NUMBER%2CPERMIT_STATUS%2CPERMIT_TYPE%2CVALUATION&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:47+00:00",
-      "last_observed_at": "2026-12-10T14:42:28+00:00",
+      "last_observed_at": "2026-12-10T22:40:42+00:00",
       "revisions": []
     },
     {
@@ -1015,7 +1015,7 @@
       "source_name": "City of Bozeman Community Development, Building Permit Data Dashboard",
       "source_url": "https://services3.arcgis.com/f4hk1qcfxRJ0L2BU/arcgis/rest/services/BP_Comm_Dev_Report_Data_view/FeatureServer/0/query?f=pjson&where=PERMIT_NUMBER+%3D+%272600041173%27&outFields=APPLICATION_DESC%2CLOCATION%2CNew_Dwelling_Units%2COBJECTID%2CPERMIT_ISSUE_DATE%2CPERMIT_NUMBER%2CPERMIT_STATUS%2CPERMIT_TYPE%2CVALUATION&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:47+00:00",
-      "last_observed_at": "2026-12-10T14:42:28+00:00",
+      "last_observed_at": "2026-12-10T22:40:42+00:00",
       "revisions": []
     },
     {
@@ -1044,7 +1044,7 @@
       "source_name": "City of Bozeman Community Development, Building Permit Data Dashboard",
       "source_url": "https://services3.arcgis.com/f4hk1qcfxRJ0L2BU/arcgis/rest/services/BP_Comm_Dev_Report_Data_view/FeatureServer/0/query?f=pjson&where=PERMIT_NUMBER+%3D+%272600041172%27&outFields=APPLICATION_DESC%2CLOCATION%2CNew_Dwelling_Units%2COBJECTID%2CPERMIT_ISSUE_DATE%2CPERMIT_NUMBER%2CPERMIT_STATUS%2CPERMIT_TYPE%2CVALUATION&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:47+00:00",
-      "last_observed_at": "2026-12-10T14:42:28+00:00",
+      "last_observed_at": "2026-12-10T22:40:42+00:00",
       "revisions": []
     },
     {
@@ -1073,7 +1073,7 @@
       "source_name": "City of Bozeman Community Development, Building Permit Data Dashboard",
       "source_url": "https://services3.arcgis.com/f4hk1qcfxRJ0L2BU/arcgis/rest/services/BP_Comm_Dev_Report_Data_view/FeatureServer/0/query?f=pjson&where=PERMIT_NUMBER+%3D+%272600041171%27&outFields=APPLICATION_DESC%2CLOCATION%2CNew_Dwelling_Units%2COBJECTID%2CPERMIT_ISSUE_DATE%2CPERMIT_NUMBER%2CPERMIT_STATUS%2CPERMIT_TYPE%2CVALUATION&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:47+00:00",
-      "last_observed_at": "2026-12-10T14:42:28+00:00",
+      "last_observed_at": "2026-12-10T22:40:42+00:00",
       "revisions": []
     },
     {
@@ -1102,7 +1102,7 @@
       "source_name": "City of Bozeman Community Development, Building Permit Data Dashboard",
       "source_url": "https://services3.arcgis.com/f4hk1qcfxRJ0L2BU/arcgis/rest/services/BP_Comm_Dev_Report_Data_view/FeatureServer/0/query?f=pjson&where=PERMIT_NUMBER+%3D+%272600041170%27&outFields=APPLICATION_DESC%2CLOCATION%2CNew_Dwelling_Units%2COBJECTID%2CPERMIT_ISSUE_DATE%2CPERMIT_NUMBER%2CPERMIT_STATUS%2CPERMIT_TYPE%2CVALUATION&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:47+00:00",
-      "last_observed_at": "2026-12-10T14:42:28+00:00",
+      "last_observed_at": "2026-12-10T22:40:42+00:00",
       "revisions": []
     },
     {
@@ -1189,7 +1189,7 @@
       "source_name": "City of Bozeman Community Development, Building Permit Data Dashboard",
       "source_url": "https://services3.arcgis.com/f4hk1qcfxRJ0L2BU/arcgis/rest/services/BP_Comm_Dev_Report_Data_view/FeatureServer/0/query?f=pjson&where=PERMIT_NUMBER+%3D+%272600041612%27&outFields=APPLICATION_DESC%2CLOCATION%2CNew_Dwelling_Units%2COBJECTID%2CPERMIT_ISSUE_DATE%2CPERMIT_NUMBER%2CPERMIT_STATUS%2CPERMIT_TYPE%2CVALUATION&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:47+00:00",
-      "last_observed_at": "2026-12-10T14:42:28+00:00",
+      "last_observed_at": "2026-12-10T22:40:42+00:00",
       "revisions": []
     },
     {
@@ -1218,7 +1218,7 @@
       "source_name": "City of Bozeman Community Development, Building Permit Data Dashboard",
       "source_url": "https://services3.arcgis.com/f4hk1qcfxRJ0L2BU/arcgis/rest/services/BP_Comm_Dev_Report_Data_view/FeatureServer/0/query?f=pjson&where=PERMIT_NUMBER+%3D+%272600041686%27&outFields=APPLICATION_DESC%2CLOCATION%2CNew_Dwelling_Units%2COBJECTID%2CPERMIT_ISSUE_DATE%2CPERMIT_NUMBER%2CPERMIT_STATUS%2CPERMIT_TYPE%2CVALUATION&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:47+00:00",
-      "last_observed_at": "2026-12-10T14:42:28+00:00",
+      "last_observed_at": "2026-12-10T22:40:42+00:00",
       "revisions": []
     },
     {
@@ -1247,7 +1247,7 @@
       "source_name": "City of Missoula Permit Atlas, issued residential projects with NEW TOWNHOME descriptions",
       "source_url": "https://services.arcgis.com/HfwHS0BxZBQ1E5DY/arcgis/rest/services/AddressesWithPermits_mso/FeatureServer/0/query?f=pjson&where=RecordID+%3D+%272025-MSS-RES-01389%27&outFields=B1_PER_GROUP%2CB1_PER_TYPE%2CDescriptionOfWork%2CFullAddress%2COBJECTID%2CRecordID%2CRecordName%2CRecordStatus%2CRecordStatusDate%2CSERV_PROV_CODE&returnGeometry=false",
       "first_observed_at": "2026-12-06T20:03:15+00:00",
-      "last_observed_at": "2026-12-10T14:42:28+00:00",
+      "last_observed_at": "2026-12-10T22:40:42+00:00",
       "revisions": []
     },
     {
@@ -1276,7 +1276,7 @@
       "source_name": "City of Missoula Permit Atlas, issued residential projects with NEW TOWNHOME descriptions",
       "source_url": "https://services.arcgis.com/HfwHS0BxZBQ1E5DY/arcgis/rest/services/AddressesWithPermits_mso/FeatureServer/0/query?f=pjson&where=RecordID+%3D+%272025-MSS-RES-01387%27&outFields=B1_PER_GROUP%2CB1_PER_TYPE%2CDescriptionOfWork%2CFullAddress%2COBJECTID%2CRecordID%2CRecordName%2CRecordStatus%2CRecordStatusDate%2CSERV_PROV_CODE&returnGeometry=false",
       "first_observed_at": "2026-12-06T20:03:15+00:00",
-      "last_observed_at": "2026-12-10T14:42:28+00:00",
+      "last_observed_at": "2026-12-10T22:40:42+00:00",
       "revisions": []
     },
     {
@@ -1305,7 +1305,7 @@
       "source_name": "City of Great Falls Building Safety, Monthly Permit Fee Listings",
       "source_url": "https://greatfallsmt.gov/DocumentCenter/View/15007/2026-Current-Permit-Valuations#page=273",
       "first_observed_at": "2026-12-08T06:51:09+00:00",
-      "last_observed_at": "2026-12-10T14:42:28+00:00",
+      "last_observed_at": "2026-12-10T22:40:42+00:00",
       "revisions": []
     },
     {
@@ -1334,7 +1334,7 @@
       "source_name": "City of Great Falls Building Safety, Monthly Permit Fee Listings",
       "source_url": "https://greatfallsmt.gov/DocumentCenter/View/15007/2026-Current-Permit-Valuations#page=272",
       "first_observed_at": "2026-12-08T06:51:09+00:00",
-      "last_observed_at": "2026-12-10T14:42:28+00:00",
+      "last_observed_at": "2026-12-10T22:40:42+00:00",
       "revisions": []
     },
     {
@@ -1363,7 +1363,7 @@
       "source_name": "City of Great Falls Building Safety, Monthly Permit Fee Listings",
       "source_url": "https://greatfallsmt.gov/DocumentCenter/View/15007/2026-Current-Permit-Valuations#page=272",
       "first_observed_at": "2026-12-08T06:51:09+00:00",
-      "last_observed_at": "2026-12-10T14:42:28+00:00",
+      "last_observed_at": "2026-12-10T22:40:42+00:00",
       "revisions": []
     },
     {
@@ -1392,7 +1392,7 @@
       "source_name": "City of Great Falls Building Safety, Monthly Permit Fee Listings",
       "source_url": "https://greatfallsmt.gov/DocumentCenter/View/15007/2026-Current-Permit-Valuations#page=272",
       "first_observed_at": "2026-12-08T06:51:09+00:00",
-      "last_observed_at": "2026-12-10T14:42:28+00:00",
+      "last_observed_at": "2026-12-10T22:40:42+00:00",
       "revisions": []
     },
     {
@@ -1421,7 +1421,7 @@
       "source_name": "City of Bozeman Community Development, Building Permit Data Dashboard",
       "source_url": "https://services3.arcgis.com/f4hk1qcfxRJ0L2BU/arcgis/rest/services/BP_Comm_Dev_Report_Data_view/FeatureServer/0/query?f=pjson&where=PERMIT_NUMBER+%3D+%272600040669%27&outFields=APPLICATION_DESC%2CLOCATION%2CNew_Dwelling_Units%2COBJECTID%2CPERMIT_ISSUE_DATE%2CPERMIT_NUMBER%2CPERMIT_STATUS%2CPERMIT_TYPE%2CVALUATION&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:47+00:00",
-      "last_observed_at": "2026-12-10T14:42:28+00:00",
+      "last_observed_at": "2026-12-10T22:40:42+00:00",
       "revisions": []
     },
     {
@@ -1450,7 +1450,7 @@
       "source_name": "City of Bozeman Community Development, Building Permit Data Dashboard",
       "source_url": "https://services3.arcgis.com/f4hk1qcfxRJ0L2BU/arcgis/rest/services/BP_Comm_Dev_Report_Data_view/FeatureServer/0/query?f=pjson&where=PERMIT_NUMBER+%3D+%272600040616%27&outFields=APPLICATION_DESC%2CLOCATION%2CNew_Dwelling_Units%2COBJECTID%2CPERMIT_ISSUE_DATE%2CPERMIT_NUMBER%2CPERMIT_STATUS%2CPERMIT_TYPE%2CVALUATION&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:47+00:00",
-      "last_observed_at": "2026-12-10T14:42:28+00:00",
+      "last_observed_at": "2026-12-10T22:40:42+00:00",
       "revisions": []
     },
     {
@@ -1479,7 +1479,7 @@
       "source_name": "City of Great Falls Building Safety, Monthly Permit Fee Listings",
       "source_url": "https://greatfallsmt.gov/DocumentCenter/View/15007/2026-Current-Permit-Valuations#page=275",
       "first_observed_at": "2026-12-08T06:51:09+00:00",
-      "last_observed_at": "2026-12-10T14:42:28+00:00",
+      "last_observed_at": "2026-12-10T22:40:42+00:00",
       "revisions": []
     },
     {
@@ -1508,7 +1508,7 @@
       "source_name": "City of Bozeman Community Development, Building Permit Data Dashboard",
       "source_url": "https://services3.arcgis.com/f4hk1qcfxRJ0L2BU/arcgis/rest/services/BP_Comm_Dev_Report_Data_view/FeatureServer/0/query?f=pjson&where=PERMIT_NUMBER+%3D+%272600041543%27&outFields=APPLICATION_DESC%2CLOCATION%2CNew_Dwelling_Units%2COBJECTID%2CPERMIT_ISSUE_DATE%2CPERMIT_NUMBER%2CPERMIT_STATUS%2CPERMIT_TYPE%2CVALUATION&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:47+00:00",
-      "last_observed_at": "2026-12-10T14:42:28+00:00",
+      "last_observed_at": "2026-12-10T22:40:42+00:00",
       "revisions": []
     },
     {
@@ -1537,7 +1537,7 @@
       "source_name": "City of Bozeman Community Development, Building Permit Data Dashboard",
       "source_url": "https://services3.arcgis.com/f4hk1qcfxRJ0L2BU/arcgis/rest/services/BP_Comm_Dev_Report_Data_view/FeatureServer/0/query?f=pjson&where=PERMIT_NUMBER+%3D+%272600041306%27&outFields=APPLICATION_DESC%2CLOCATION%2CNew_Dwelling_Units%2COBJECTID%2CPERMIT_ISSUE_DATE%2CPERMIT_NUMBER%2CPERMIT_STATUS%2CPERMIT_TYPE%2CVALUATION&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:47+00:00",
-      "last_observed_at": "2026-12-10T14:42:28+00:00",
+      "last_observed_at": "2026-12-10T22:40:42+00:00",
       "revisions": []
     },
     {
@@ -1566,7 +1566,7 @@
       "source_name": "City of Bozeman Community Development, Building Permit Data Dashboard",
       "source_url": "https://services3.arcgis.com/f4hk1qcfxRJ0L2BU/arcgis/rest/services/BP_Comm_Dev_Report_Data_view/FeatureServer/0/query?f=pjson&where=PERMIT_NUMBER+%3D+%272600041085%27&outFields=APPLICATION_DESC%2CLOCATION%2CNew_Dwelling_Units%2COBJECTID%2CPERMIT_ISSUE_DATE%2CPERMIT_NUMBER%2CPERMIT_STATUS%2CPERMIT_TYPE%2CVALUATION&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:47+00:00",
-      "last_observed_at": "2026-12-10T14:42:28+00:00",
+      "last_observed_at": "2026-12-10T22:40:42+00:00",
       "revisions": []
     },
     {
@@ -1595,7 +1595,7 @@
       "source_name": "City of Bozeman Community Development, Building Permit Data Dashboard",
       "source_url": "https://services3.arcgis.com/f4hk1qcfxRJ0L2BU/arcgis/rest/services/BP_Comm_Dev_Report_Data_view/FeatureServer/0/query?f=pjson&where=PERMIT_NUMBER+%3D+%272600040961%27&outFields=APPLICATION_DESC%2CLOCATION%2CNew_Dwelling_Units%2COBJECTID%2CPERMIT_ISSUE_DATE%2CPERMIT_NUMBER%2CPERMIT_STATUS%2CPERMIT_TYPE%2CVALUATION&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:47+00:00",
-      "last_observed_at": "2026-12-10T14:42:28+00:00",
+      "last_observed_at": "2026-12-10T22:40:42+00:00",
       "revisions": []
     },
     {
@@ -1624,7 +1624,7 @@
       "source_name": "City of Bozeman Community Development, Building Permit Data Dashboard",
       "source_url": "https://services3.arcgis.com/f4hk1qcfxRJ0L2BU/arcgis/rest/services/BP_Comm_Dev_Report_Data_view/FeatureServer/0/query?f=pjson&where=PERMIT_NUMBER+%3D+%272500040093%27&outFields=APPLICATION_DESC%2CLOCATION%2CNew_Dwelling_Units%2COBJECTID%2CPERMIT_ISSUE_DATE%2CPERMIT_NUMBER%2CPERMIT_STATUS%2CPERMIT_TYPE%2CVALUATION&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:47+00:00",
-      "last_observed_at": "2026-12-10T14:42:28+00:00",
+      "last_observed_at": "2026-12-10T22:40:42+00:00",
       "revisions": []
     },
     {
@@ -1653,7 +1653,7 @@
       "source_name": "City of Bozeman Community Development, Building Permit Data Dashboard",
       "source_url": "https://services3.arcgis.com/f4hk1qcfxRJ0L2BU/arcgis/rest/services/BP_Comm_Dev_Report_Data_view/FeatureServer/0/query?f=pjson&where=PERMIT_NUMBER+%3D+%272500040092%27&outFields=APPLICATION_DESC%2CLOCATION%2CNew_Dwelling_Units%2COBJECTID%2CPERMIT_ISSUE_DATE%2CPERMIT_NUMBER%2CPERMIT_STATUS%2CPERMIT_TYPE%2CVALUATION&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:47+00:00",
-      "last_observed_at": "2026-12-10T14:42:28+00:00",
+      "last_observed_at": "2026-12-10T22:40:42+00:00",
       "revisions": []
     },
     {
