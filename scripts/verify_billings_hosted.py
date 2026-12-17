@@ -29,6 +29,9 @@ QUALIFYING = {
     "PR2600347": ("2026-11-23", "MULTIFAMILY"),
     "PR2600348": ("2026-11-23", "MULTIFAMILY"),
 }
+LOFTS = {f"PR260{number}": street for number, street in enumerate(
+    (207, 231, 225, 219, 213, 237, 243, 255, 261, 267, 291, 297, 303, 285, 279, 273, 249), start=2533
+)}
 IDENTITY = ("key", "issuer", "permit_number", "issue_date", "classification", "source_url")
 HISTORY_FIELDS = {"first_observed_at", "last_observed_at", "revisions"}
 
@@ -59,6 +62,21 @@ def verify_official_reports(source):
             for number, row in records.items() if row["classification"]
         })
     verify(len(seen) == 39 and qualified == QUALIFYING, "Billings archived issue scope did not match official controls")
+    url = urljoin(source["source_url"], "/Archive/ViewFile/Item/19979")
+    with collect.request(url) as response:
+        text = pdf_text(response.read(MAX_PDF + 1))
+    rows = parse_report(text, date(2026, 12, 12))
+    verify(len(rows) == 24 and not seen.intersection(rows), "Billings Dec 12 edition did not reconcile")
+    verify(parse_report(text, date(2026, 12, 12)) == rows, "Billings Dec 12 replay changed")
+    verify({key for key, row in rows.items() if row["classification"]} == set(LOFTS),
+           "Unexpected primary permits in Billings Dec 12 report")
+    for key, street in LOFTS.items():
+        row = rows[key]
+        verify(row["issued"] == "2026-12-11" and row["classification"] == "MULTIFAMILY"
+               and row["address"] == f"{street} SIOUX LN, BILLINGS, MT 59105"
+               and row["project_name"] == f"LB Lofts Apartments - {street} Sioux Lane"
+               and row["contractor"] == "LANGLAS & ASSOC., INC.", f"Billings source mismatch for {key}")
+    totals[url] = len(rows)
     return totals
 
 
@@ -74,6 +92,9 @@ def verify_outputs(public, baseline, preview):
         for row in records if row["issuer"] == "Billings" and "2026-11-03" <= row["issue_date"] <= "2026-11-28"
     }
     verify(billings == QUALIFYING, "The hosted released shape does not match the five Billings controls")
+    lofts = {row["permit_number"] for row in records if row["issuer"] == "Billings"
+             and row["issue_date"] == "2026-12-11" and row["classification"] == "MULTIFAMILY"}
+    verify(set(LOFTS) <= lofts, "Billings Dec 11 apartment issues missing from hosted preview")
     with (public / "data/permits.csv").open(encoding="utf-8-sig", newline="") as target:
         verify([identity(row) for row in csv.DictReader(target)] == identities,
                "Hosted permit CSV does not match JSON")
@@ -152,7 +173,7 @@ def main():
     }
     print(json.dumps({
         "official_report_counts": reports, "total_official_issues": sum(reports.values()),
-        "qualifying_permits": QUALIFYING, "previous_records": len(baseline["permits"]),
+        "november_controls": QUALIFYING, "december_controls": sorted(LOFTS), "previous_records": len(baseline["permits"]),
         "records_retained_after_each_isolated_failure": retained,
     }))
 

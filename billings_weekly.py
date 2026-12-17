@@ -67,6 +67,14 @@ def classification(use, work, project):
 def parse_report(text, period):
     lines = [line.strip() for line in text.splitlines() if line.strip()]
     header = " ".join(" ".join(line.replace("_", " ").split()) for line in lines[:2])
+    # In the Dec 12 edition only "Use" wraps under the Building column.
+    # Require the full column sequence so unrelated continuation text cannot qualify.
+    if len(lines) >= 2 and lines[1].casefold() == "use":
+        columns = re.split(r" {2,}", lines[0].replace("_", " ").casefold())
+        if columns == ["permit number", "building", "permit application", "date issued",
+                       "permit address", "owner name", "contractor name", "project name", "total valuation"]:
+            columns[1] = "building use"
+            header = " ".join(columns)
     if any(expected.casefold() not in header.casefold() for expected in HEADERS):
         raise RuntimeError("Billings issued PDF lacks the expected row labels")
     totals = [int(total) for total in TOTAL.findall(text)]

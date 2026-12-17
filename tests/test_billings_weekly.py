@@ -24,6 +24,22 @@ def row(number, use, work, project, issued="11/23/2026"):
 
 
 class BillingsWeeklyTests(unittest.TestCase):
+    def test_wrapped_building_use_requires_known_columns_and_totals(self):
+        header = HEADER.replace("Building Use  Application Type", "Building  Permit Application")
+        header = header.replace("Permit Address", "Permit_Address") + "\n                 Use"
+        permit = row("PR2602546", "MUL", NEW_APARTMENTS, "LB Lofts Apartments", "12/11/2026")
+        text = report(permit).replace(HEADER, header)
+        period = date(2026, 12, 12)
+        parsed = parse_report(text, period)["PR2602546"]
+        self.assertEqual(parsed["classification"], "MULTIFAMILY")
+        self.assertEqual(parsed["issued"], "2026-12-11")
+        self.assertEqual(parsed["contractor"], "BUILDER LLC")
+        for old, new in (("Use", "Unit"), ("Date Issued", "Date Applied"),
+                         ("Owner Name  Contractor Name", "Contractor Name  Owner Name"),
+                         ("Total Permits  1", "Total Permits  2")):
+            with self.subTest(old=old), self.assertRaises(RuntimeError):
+                parse_report(text.replace(old, new), period)
+
     def test_intermediate_week_gap_and_unverified_index_fail(self):
         start = date(2026, 11, 1)
         self.assertEqual(archive_reports(ARCHIVE, start, WEEK),
